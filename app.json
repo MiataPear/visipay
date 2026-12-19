@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "VisiPay",
+    "slug": "visipay",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0B5D4E",
+        "foregroundImage": "./assets/android-icon-foreground.png"
+      }
+    },
+    "backgroundColor": "#F6F8F7"
+  }
+}
